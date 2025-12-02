@@ -1,0 +1,24 @@
+# ROS build folders
+build/
+devel/
+install/
+logs/
+.catkin_tools/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# IDE / editor
+.vscode/
+.idea/
+
+# Backup / temp
+*.swp
+*.swo
+*.bak
+
+# Credentials or local configs
+*.env
+
+
